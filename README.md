@@ -1,5 +1,5 @@
 ## 👨‍💻 Bruno Barbosa de S. Dantas
-Estudante do Ensino Médio Técnico em Informática, apaixonado por tecnologia e desenvolvimento de soluções digitais.
+Estudante do Ensino Médio Técnico em Informática, se aventurando na tecnologia e desenvolvimento de soluções digitais.
 
 ### 🚀 Conhecimentos
 - Lógica de Programação (Python)
